@@ -301,7 +301,3 @@ internship and portfolio purposes.
 
 MedCore HMS provides a responsive hospital management
 interface designed for desktop, tablet and mobile devices.
-
-## 📌 Project Status
-
-Frontend demonstration for educational and portfolio purposes.
