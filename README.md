@@ -119,6 +119,11 @@ pnpm exec eslint src --max-warnings 0
 pnpm audit
 pnpm audit --prod
 ```
+## 🌐 Live Demo
+
+Experience the MedCore HMS – Hospital Management System online.
+
+🔗 [Launch MedCore HMS](https://medcore-hms-sigma.vercel.app/)
 
 ## Demonstration Instructions
 
@@ -241,3 +246,38 @@ pending laboratory approvals, upcoming follow-ups and recent
 prescriptions using synthetic browser data.
 
 Doctor selection is not secure identity verification.
+
+
+
+## 📸 Application Screenshots – Mobile Responsive View
+
+### 1. Home Page – MedCore HMS
+![Home Page](screenshots/01-home-page.jpg)
+
+### 2. Hospital Administration Dashboard
+![Admin Dashboard](screenshots/02-admin-dashboard.jpg)
+
+### 3. User Login and Demo Sign-In
+![Login Page](screenshots/03-login-page.jpg)
+
+### 4. Doctor Dashboard
+![Doctor Dashboard](screenshots/04-doctor-dashboard.jpg)
+
+### 5. Navigation Menu and Hospital Modules
+![Navigation Menu](screenshots/05-navigation-menu.jpg)
+
+### 6. Workspace Settings and Configuration
+![Workspace Settings](screenshots/06-workspace-settings.jpg)
+
+## 🌐 Live Demo
+
+[Visit MedCore HMS](https://medcore-hms-sigma.vercel.app/)
+
+## 📱 Responsive Design
+
+MedCore HMS provides a responsive hospital management
+interface designed for desktop, tablet and mobile devices.
+
+## 📌 Project Status
+
+Frontend demonstration for educational and portfolio purposes.
