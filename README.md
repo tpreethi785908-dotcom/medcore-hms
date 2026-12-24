@@ -1,3 +1,4 @@
+
 # MedCore HMS
 
 ### Connected Care. Smarter Management.
@@ -251,28 +252,51 @@ Doctor selection is not secure identity verification.
 
 ## 📸 Application Screenshots – Mobile Responsive View
 
+
 ### 1. Home Page – MedCore HMS
-![Home Page](screenshots/01-home-page.jpg)
+
+<img width="300" alt="Home Page" src="https://github.com/user-attachments/assets/41536b22-4822-4129-aa5d-ed808ba6224b" />
 
 ### 2. Hospital Administration Dashboard
-![Admin Dashboard](screenshots/02-admin-dashboard.jpg)
 
-### 3. User Login and Demo Sign-In
-![Login Page](screenshots/03-login-page.jpg)
+<img width="300" alt="Admin Dashboard" src="https://github.com/user-attachments/assets/8292bdf5-4c01-4e3c-b5ca-9cd9827e8aae" />
 
-### 4. Doctor Dashboard
-![Doctor Dashboard](screenshots/04-doctor-dashboard.jpg)
+### 3. User Login and Authentication Interface
 
-### 5. Navigation Menu and Hospital Modules
-![Navigation Menu](screenshots/05-navigation-menu.jpg)
+<img width="300" alt="Login Page" src="https://github.com/user-attachments/assets/08994487-7afb-4212-bac8-2b7ba0111556" />
 
-### 6. Workspace Settings and Configuration
-![Workspace Settings](screenshots/06-workspace-settings.jpg)
+### 4. Doctor Dashboard and Clinical Workspace
+
+<img width="300" alt="Doctor Dashboard" src="https://github.com/user-attachments/assets/6faa3c2f-2a69-4060-8657-8be4511d0cb3" />
+
+### 5. Navigation Menu and Hospital Management Modules
+
+<img width="300" alt="Navigation Menu" src="https://github.com/user-attachments/assets/789054ab-dd35-4ffe-bfdb-9be88b5d45f1" />
+
+### 6. Workspace Settings and System Configuration
+
+<img width="300" alt="Workspace Settings" src="https://github.com/user-attachments/assets/f687eb77-1c00-484f-8167-01d75b2cac46" />
+
+---
 
 ## 🌐 Live Demo
 
-[Visit MedCore HMS](https://medcore-hms-sigma.vercel.app/)
+Explore the MedCore HMS – Hospital Management System online.
 
+🔗 [Launch MedCore HMS](https://medcore-hms-sigma.vercel.app/)
+
+## 📱 Responsive Design
+
+- Desktop-friendly interface
+- Mobile-responsive layout
+- Role-based dashboard interfaces
+- Professional healthcare-themed design
+- User-friendly navigation
+
+## 📌 Project Status
+
+Frontend demonstration developed for educational,
+internship and portfolio purposes.
 ## 📱 Responsive Design
 
 MedCore HMS provides a responsive hospital management
