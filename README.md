@@ -120,11 +120,7 @@ pnpm exec eslint src --max-warnings 0
 pnpm audit
 pnpm audit --prod
 ```
-## 🌐 Live Demo
 
-Experience the MedCore HMS – Hospital Management System online.
-
-🔗 [Launch MedCore HMS](https://medcore-hms-sigma.vercel.app/)
 
 ## Demonstration Instructions
 
